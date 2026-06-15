@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+*.pyo
+data/raw/*.csv
+!data/raw/.gitkeep
+app/model.pkl
+.env
+*.egg-info/
+dist/
+build/
